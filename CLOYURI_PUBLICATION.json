@@ -1,0 +1,8 @@
+{
+  "path": "hardware/cloyuri",
+  "repository": "cloyuri_android_hardware_cloyuri",
+  "source_revision": "670ef42d08d9c2f6c2b6fa112fc3b48e4f002623",
+  "history": "current source snapshot; upstream ancestry is not included",
+  "excluded_files": [],
+  "verified_upstream_test_keys": []
+}
